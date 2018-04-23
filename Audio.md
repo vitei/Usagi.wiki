@@ -39,7 +39,7 @@ There are three primary audio components:
 
 ## Playing sounds  
 
-The audio tool will generate a .proto file to match your new VPB file in **ProjectName**/**ProjectName** (the source directory for the project), and all proto files in turn result in a corresponding .pb.h file which you can read in C++. These enum values in this proto file are the signed CRC32 values of the effects in your sound bank and can be used to request an effect to be played.
+The audio tool will generate a .proto file to match your new VPB file in **ProjectName**/audio_gen, and all proto files in turn result in a corresponding .pb.h file which you can read in C++. These enum values in this proto file are the signed CRC32 values of the effects in your sound bank and can be used to request an effect to be played.
 
 To play from C++ you can either create a one shot isolated sound by using the Audio singleton play functions and (e.g. Audio::Inst()->Play3DSound(pos, CRC value, volume) or you can use the component system.  
 
