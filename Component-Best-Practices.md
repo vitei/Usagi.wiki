@@ -1,6 +1,3 @@
-Component System Best Practices
-===============================
-
 This document describes some of the best practices to bear in mind when writing
 systems or designing components.
 

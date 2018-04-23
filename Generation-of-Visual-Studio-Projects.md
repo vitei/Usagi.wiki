@@ -1,5 +1,3 @@
-# Generation of visual studio projects
-
 Visual Studio vcxproj project files are automatically generated.
 
 Tools/build/generator.rb contains two tuples, one for engine static library projects and one for dll projects.  

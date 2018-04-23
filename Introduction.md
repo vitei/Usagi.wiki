@@ -1,5 +1,3 @@
-# Introduction
-
 The word Usagi is Japanese for rabbit. Rabbits are quick, nimble and light, and that was our goal for the engine.  
 
 As other studios were increasingly switching to third party engines due to the power offered by modern hardware, Vitei was developing for the 3DS.  

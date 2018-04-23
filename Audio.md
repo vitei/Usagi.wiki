@@ -1,5 +1,3 @@
-# Audio 
-
 ## Overview
 
 Audio in Usagi is fairly simple. Like so many of the libraries it had to assume very little in the way of hardware capabilities other than the ability to stream, playback and dynamically alter pitch.

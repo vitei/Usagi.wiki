@@ -1,5 +1,3 @@
-# Scene
-
 The code in Scene is the higher level code associated with rendering the game world.  
 
 ## RenderNode  

@@ -1,5 +1,3 @@
-# Usagi Physics
-
 ## RigidBodies
 
 Unless the rigidbody is marked as a kinematic body, the TransformComponent of the entity is driven by the PhysicsSystem: do not modify the transform manually. On the other hand, the transform of a kinematic body is set up manually by modifying the TransformComponent, which must happen in a system with priority number larger than SYSTEM_FETCH_VEHICLE_SIMULATION_RESULTS.

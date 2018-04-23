@@ -1,5 +1,3 @@
-# Layouts
-
 The layouts library is almost entirely empty. The layout library was viteis 2D rendering code for menus and HUDs, unfortunately they were previously created using a proprietary tool and as such have been removed.  
 
 The code was restructured to use msdfgen to generate distance field fonts, however as there is no concept of a layout system anymore setup for rendering is quite verbose.

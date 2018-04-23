@@ -1,5 +1,3 @@
-# Graphics
-
 ## Overview  
 
 The graphics library is only for low level rendering code, this document assumes that the reader is familiar with either DirectX12 or Vulkan, and will not attempt to cover any fundamental topics.

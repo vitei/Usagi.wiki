@@ -1,5 +1,3 @@
-# Contributors
-
 A huge amount of the task of open sourcing usagi was removing platform specific code so we we were unable to maintain the git history.  
 
 Here is a brief overview of the programmers who contributed to the parts of the Usagi codebase to survive the open sourcing process.

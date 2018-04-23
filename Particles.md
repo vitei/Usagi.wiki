@@ -1,5 +1,3 @@
-# Particles
-
 The particle system was designed prioritizing performance.
 On the previous title the CPU overhead of the middleware particles we were using was too high, time was spent optimizing when to switch off effects and at what distance to draw them. Usagi's particle system was designed to be light-weight enough to never have to allocate programmer resources to optimizing individual effects rather than the system.  
 

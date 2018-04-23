@@ -1,5 +1,3 @@
-# Coding Standards
-
 The following standards are those that should be enforced in Usagi. There may be older code that does not adhere to these standards, that code should be corrected as you come across it.
 
 ## Editor settings

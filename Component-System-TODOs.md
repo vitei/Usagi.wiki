@@ -1,5 +1,3 @@
-# Component Entity System TODOs
-
 This page is a fairly hodge-podge list of things that we either *should* do, or would be worth considering or experimenting with, in no particular order so I can just add to the list as things occur to me (or anyone else).  Some of them are super vague and abstract, others are really specific `TODO` tasks.  This is basically the wiki equivalent to the scrap of paper I usually keep around me so that other people can read it.  Feel free to add to the list!
 
 - Use the different appropriate platform/build defines when running the `systems-scanner` tool.  This is actually harder than it sounds, because the systems scanner always uses clang and Windows include paths to parse the C++ files, so if we're doing osx specific stuff inside `PLATFORM_OSX` defines the scanner won't know what to make of it.  Debug and release alternatives might be doable though.

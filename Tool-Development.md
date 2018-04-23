@@ -1,5 +1,3 @@
-# Tool Authoring
-
 The majority of the tools in Usagi were created using the [Sony Authoring Tool Framework](https://github.com/SonyWWS/ATF).  
 Specific details about each tool will be detailed as their source is made available.  
 

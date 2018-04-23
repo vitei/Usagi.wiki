@@ -1,5 +1,3 @@
-# Memoroy
-
 ## Memory types
 
 Memory allocation is platform specific, as such the heap types are defined in each platforms mem_ps.h. All platforms must define MEMTYPE_STANDARD and MEMTYPE_NETWORK in their MemType enums, but they are free to add additional heaps for platform specific allocations.  

@@ -1,5 +1,3 @@
-# Platform specific code
-
 We separate out platform specific code into its own subdirectory. The build system knows which directories are used by each platform and adds or excludes them accordingly.  
 
 Usually Usagi uses composition, rather than interfaces for platform specific behaviour. This is because of the hardware we were running on; performance was more important than build times. Feel free to create interfaces and instantiate platform specific behaviour through a derived class if that better suits your needs.  

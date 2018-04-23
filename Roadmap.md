@@ -1,5 +1,3 @@
-# Roadmap
-
 There is no aim to expand the scope of the engine, the current aims are as follows:
  - Open source the full tool set
  - Replace tools removed when open sourcing the project

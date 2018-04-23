@@ -1,5 +1,3 @@
-# Ayataka
-
 Ayataka is the model converter for Usagi, it was designed to be able to handle a wide variety of model formats and convert them to a common type.  
 
 It is the oldest tool in Usagi, and whilst it has been updated to use the protocol buffer files it is dependent on building the game first. 

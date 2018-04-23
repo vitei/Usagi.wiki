@@ -1,5 +1,3 @@
-# Resource
-
 The resource library contains all of the code relating to loading assets from disc and tracking them in memory. In most cases when Usagi falls short it is because of the hardware it was targetting, there is no threaded loading - this required us to load everything in advance and hurt load times. Refactoring this library is a high priority.  
 
 ## Resources

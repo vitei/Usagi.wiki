@@ -1,5 +1,3 @@
-# Scripting
-
 Scripting in Usagi is done using LUA.  
 
 The scripts in Usagi are not designed to handle generic gameplay code, but specialized code for levels, bosses etc.  They are intentionally entirely event driven to limit how much of the internal workings of the game is exposed to designers, reducing the potential for bugs to be introduced from the scripting side. Combined with customized AI behaviour trees they allow for a good amount of flexibility.    

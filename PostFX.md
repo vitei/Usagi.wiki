@@ -1,6 +1,3 @@
-# PostFX
-
-
 The PostFX library is for all code relating to post process effects. Given the focus on 3DS this library is not overly fleshed out.  
 
 ## PostFXSys  

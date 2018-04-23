@@ -1,5 +1,3 @@
-# Audio Tool
-
 The audio tool repository is not yet open sourced but the binary is included in "Usagi/Tools/AudioTool/AudioTool.exe"  
 
 The first thing you must do is set the directory of the audio files you wish to work with (usually **Project Name**/Data/Audio)  

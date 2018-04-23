@@ -1,5 +1,3 @@
-# Modules
-
 Modules were a last minute addition added to allow open sourcing the project without having to strip out Oculus support (or require the SDK be installed even if you don't want it).  
 
 Modules are projects which generate dll's. They should do as little as possible and reference as few other libraries as possible.  
