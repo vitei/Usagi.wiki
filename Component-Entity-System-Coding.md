@@ -155,7 +155,7 @@ As you can see they will usually be spawned attached to another entity (often th
   
 ## Events  
 
-Events, like models, are defined in protocol buffer files. They are the method of sending signals between systems on different entities (or systems on the same entity).
+Events, like components, are defined in protocol buffer files. They are the method of sending signals between systems on different entities (or systems on the same entity).
 
 ```
 package usg.Events;
