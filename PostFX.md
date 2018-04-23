@@ -12,7 +12,7 @@ void PostFXSys::Init(GFXDevice* pDevice, uint32 uWidth, uint32 uHeight, uint32 u
 
 Where effect flags is a bit field specifying the effects you want your game to support (not necessarily be enabled all of the time).
  - EFFECT_FXAA - [Fast approximate anti-aliasing](https://en.wikipedia.org/wiki/Fast_approximate_anti-aliasing)
- - EFFECT_BLOOM - [Bloom](https://en.wikipedia.org/wiki/Bloom_(shader_effect) - Will cause the system to generate HDR targets
+ - EFFECT_BLOOM - [Bloom](https://en.wikipedia.org/wiki/Bloom_(shader_effect)) - Will cause the system to generate HDR targets
  - EFFECT_DEFERRED_SHADING - [Deferred Shading](https://en.wikipedia.org/wiki/Deferred_shading)
  - EFFECT_SKY_FOG - A skysphere using a cube map which blends in with the geometry based on distance
  - EFFECT_SMAA - [Enhanced Subpixel Morphological Antialiasing](http://www.iryoku.com/smaa/)
