@@ -43,8 +43,17 @@ When using a model component every bone in a model will become its own entity, f
 You can override model material variables at runtime by calling OverrideVariable (see the OverrideColorEvent in ModelEvents for an example). For details on how to specify model shaders and associate material variables see [Ayataka Model Loader](Ayataka) (note the FBX importer currently does not support multiple materials).  
 
 If you want animations you should add a ModelAnimComponent. By default all FBX files when converted output their animations as .vskla files.  
+
+```yaml
+ModelComponent:
+  name: test/test.vmdf
+ModelAnimComponent:
+ name: "VPB/Animations/Test.vpb"
+```
+
 The name in ModelAnimComponent is not a name of an animation you want to play, rather it is the name of a yml file Data\VPB\Animations. This yml file should contain a single Usg::SkeletalAnim::AnimChain, e.g.  
 
+VPB/Animations/Test.yml:   
 ```yaml
 <% include Usg::SkeletalAnim %>
 
