@@ -27,9 +27,6 @@ distance travelled over the course of a frame from the data in the
 behaviour on the total distance travelled by an entity (which may be a
 projectile, a car, or whatever) over the course of its lifetime.
 
-We were making this mistake for some time and there are presently no shortage of
-examples of what not to do, e.g. the SoundSystem acting on a SoundComponent.  
-
 It is definitely possible to waste time thinking of names for things, but a
 little bit of consideration can help guide you to a more flexible, reusable
 design.
