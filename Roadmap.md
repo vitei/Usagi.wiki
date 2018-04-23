@@ -1,0 +1,63 @@
+# Roadmap
+
+There is no aim to expand the scope of the engine, the current aims are as follows:
+ - Open source the full tool set
+ - Replace tools removed when open sourcing the project
+ - Make use of multiple threads
+ - Resolve known issues
+ - Target more modern hardware.  
+
+Below is a high level overview of the current plans for Usagi.  
+
+## 0.1 Initial public release (current)
+
+All platform specific code removed  
+Simple example demo (for usage only)  
+Documentation first pass
+
+## 0.2 Code Cleanup
+
+Complete the switch from OpenGL to Vulkan  
+Prevent GetComponent being called during signals  
+Automated construction of new projects (project templates, build files, etc)  
+Alter build system to find platform specific code in other repositories  
+
+## 0.3 Resource Creation and loading
+
+gltf Model support  
+Resources pak files with dependencies listed.  
+Audio Tool updated to use XAudio2  
+Audio Tool public release  
+AI Tool public release  
+New particle editor release
+
+## 0.4 Rendering Improvements
+
+Gamma correction  
+Ambient occlusion  
+Physically based rendering  
+Improved bloom  
+Improved particles
+
+
+## 0.5 Multi-threading
+
+Threaded resource loading  
+Update systems code to run on as many cores as available
+
+
+## 0.6 Potential candidate for external projects
+
+AI tool extensible with per-project behaviours  
+Level Editor running the Usagi engine internally  
+Creation of entity hierarchies using the Level Editor  
+Replacement UI system  
+
+## 1.0 Tested and documented  
+
+Larger scope demo demonstrating all the functionality available  
+Majority of systems stress tested  
+More detailed documentation
+
+
+
