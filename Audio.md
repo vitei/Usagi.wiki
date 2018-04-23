@@ -33,9 +33,9 @@ The generated enum name will be **SoundBankName**Audio
 ## Components
 
 There are three primary audio components:  
-SoundActorComponent  - Tracks an entities position and velocity, should be added to any moveable sound emitting entity.
-SoundComponent - Holds a handle to the last spawned sound, the presence of this component allows an entity to react to sound events
-AudioListenerComponent - A listener should be attached to wherever the player is supposedly located in virtual space. It tracks the position and velocity of that entity to be used when calculating positional audio.
+SoundActorComponent  - Tracks an entities position and velocity, should be added to any moveable sound emitting entity.  
+SoundComponent - Holds a handle to the last spawned sound, the presence of this component allows an entity to react to sound events  
+AudioListenerComponent - A listener should be attached to wherever the player is supposedly located in virtual space. It tracks the position and velocity of that entity to be used when calculating positional audio.  
 
 ## Playing sounds  
 
