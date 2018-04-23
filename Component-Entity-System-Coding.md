@@ -1,9 +1,15 @@
+## Traditional CES approaches
+
 Traditional component entity systems were popularized in the PS3 era, when work had to be distributed between all of the SPUs with jobs. Splitting work in this manner was efficient, but having worked with them they did have a number of shortcomings in terms of creating complex code, and the amount of manual work that was required to manage them; if as a small team we were going to down this road we wanted solutions to both of these issues.  
 
-Most examples of entity systems perform single 1:1 tasks (like updating particle systems), however in our experience most game code (both engine and gameplay) is one-to-many.  By introducing a hierarchy we found that we were did not need special case code for these eventualities.  Although systems only act on a single entity they can read from parent entities (whose update of that system is guaranteed to be finished first).  
+Most examples of entity systems perform single 1:1 tasks (like updating particle systems), however in our experience most game code (both engine and gameplay) is one-to-many.  
+
+## Usagi's Approach
+
+By introducing a hierarchy we found that we were did not need special case code for interactions between entities.  Although systems only act on a single entity they can read from parent entities (whose update of that system is guaranteed to be finished first).  
 We also introduced messages between systems to handle special events, allowing systems attached to one entity to trigger signals on completely different entities.  Between these two abilities complex interactions were made possible without negatively impacting performance.  
 
-As for the other issue, the amount of manual work setting up a system (e.g. having to actively manage timings and threading) which would have likely lead to only a fraction of the codebase being optimized we solved this by designing a system where parallelization candidates could be automatically chosen by looking at overlap of inputs and outputs, as well as by splitting the hierarchy tree. By enforcing a rule that no system could act on components other than in a single entity, and only read from entities directly above it in the tree we ensured that all branches of the tree could be safely updated in parallel. A single priority value is used to ensure the correct ordering where dependencies exist.  
+To avoid the amount of manual work setting up a system we designed a system where parallelization candidates could be automatically chosen by looking at overlap of inputs and outputs, as well as by splitting the hierarchy tree. By enforcing a rule that no system could act on components other than in a single entity, and only read from entities directly above it in the tree we ensured that all branches of the tree could be safely updated in parallel. A single priority value is used to ensure the correct ordering where dependencies exist.  
 
 As this the most unique aspect of Usagi we would eventually like to decouple the systems code into a separate library and respository.  
 
@@ -19,7 +25,8 @@ So what does the hierarchy look like.
 
 That hierarchy drives everything about code design in Usagi.  
 
-
+Although entities often represent objects and bones in the world they do not have to do so, it is perfectly acceptable to have entities in the tree who are only logically part of the hierarchy.  
+One of the constraints we impose for simplicity is to only allow one component of each type per entity, but what if you wanted to update multiple UV sets at different speeds? You can place attach UV modifier into a seperate child entity (they will message the first parent entity with a model component with the new values).
 
 ## Components
 
