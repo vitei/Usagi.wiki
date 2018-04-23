@@ -5,8 +5,6 @@ There is no aim to expand the scope of the engine, the current aims are as follo
  - Resolve known issues
  - Target more modern hardware.  
 
-Below is a high level overview of the current plans for Usagi.  
-
 ## 0.1 Initial public release (current)
 
 All platform specific code removed  
