@@ -24,4 +24,7 @@ You can manually add projects to your solution file as it is not automatically g
 The project name and project id must match those in generator.rb
 
 
-To generate the projects you should right click on ProjectGenerator in the solution and build (note due to build dependencies this currently may fail the first time). You will need to build it for the version of the game you wish to run (debug or release).
+To generate the projects you should right click on ProjectGenerator in the solution and build (note due to build dependencies this currently may fail the first time). You will need to build it for the version of the game you wish to run (debug or release).   
+
+By default all cpp files will be picked up except those in directories which begin with **_**  e.g. **_exclude** includes the precompiled header file. Platform specific code is contained in these underscore pre-pended directories, the build system knows which directories each platform requires.
+You can adjust the files that will be compiled on a per platform basis by adding a .source.platform file (e.g. .sources.win)
