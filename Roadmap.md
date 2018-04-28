@@ -34,7 +34,7 @@ Ambient occlusion
 Physically based rendering  
 Improved bloom  
 Improved particles
-
+Improved shadows
 
 ## 0.5 Multi-threading
 
