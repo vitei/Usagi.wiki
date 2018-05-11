@@ -21,7 +21,7 @@ Alter build system to find platform specific code in other repositories
 ## 0.3 Resource Creation and loading
 
 gltf Model support  
-Resources pak files with dependencies listed.  
+Resource pak files with dependencies listed.  
 Audio Tool updated to use XAudio2  
 Audio Tool public release  
 AI Tool public release  
