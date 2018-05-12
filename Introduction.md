@@ -49,7 +49,7 @@ Finally the tool set was always quite limited:
 To put a positive spin on this though, some of these issues were only highlighted because of the performance successes of the engine. We ended up with far more artist produced particle effects (the need for programmer specially optimised effects was removed entirely) and animations despite the shorter development time.  
 Work has started on the level editor to allow the creation of entity definitions. But in its current state Usagi is only really programmer friendly.  
 
-Additionally in open sourcing the project we had to remove the following tools:  
+Additionally in open sourcing the project we had to remove the following tools as they were not internally produced:  
  - Model material editor
  - UI editor  
 
