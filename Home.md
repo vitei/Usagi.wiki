@@ -38,4 +38,4 @@ For game-specific notes, please refer to the wiki for that game.
 
 **Build System**
 - [Generation of visual studio projects](Generation-of-Visual-Studio-Projects)
-- [Setting up a new project](NewProject)
+- [Setting up a new project](Creating-a-New-Project)
