@@ -92,7 +92,7 @@ The PipelineStateDecl includes much more information but all the the declaration
 
 ## Lighting  
 
-Usagi supports both forward and deferred shading (more information on support for these in PostFX). The supported light types are as follows:
+Usagi supports both forward and deferred shading (more information on support for these in PostFX). The supported light types are as follows:  
 DirLight (Directional)  
 PointLight (Point)  
 SpotLight (Spot)  
