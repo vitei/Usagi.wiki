@@ -38,7 +38,7 @@ As it is a bitfield your render node can be set to RENDER_MASK_ALL|RENDER_MASK_S
 
 The scene library also includes all of the model code. The best way to use these in game is using the ModelComponent. So long as your entity has a TransformComponent, MatrixComponent and ModelComponent it should operate correctly. To move the model you should update the base entities TransformComponent rather than attempting to access the model runtime data.  
 
-When using a model component every bone in a model will become its own entity, for details on how to add components to this automatically generated entities see [Component entity system coding](Component entity system coding).  
+When using a model component every bone in a model will become its own entity, for details on how to add components to this automatically generated entities see [Component entity system coding](Component-entity-system-coding).  
 
 You can override model material variables at runtime by calling OverrideVariable (see the OverrideColorEvent in ModelEvents for an example). For details on how to specify model shaders and associate material variables see [Ayataka Model Loader](Ayataka) (note the FBX importer currently does not support multiple materials).  
 
