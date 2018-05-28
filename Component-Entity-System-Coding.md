@@ -323,7 +323,7 @@ public:
 ```
 
 As you can see, all systems inherit from the class System.  They should be placed in cpp files, nothing about them needs to be exposed in headers (the boiler plate will automatically take care of hooking them up). Standard classes should be one class per file, but feel free to add multiple systems per file, with no header required we found grouping systems made them easier to keep track of (and given that most systems only perform a couple of lines of code giving each its own cpp file can needlessly increase compile times).   
-They must also define a set of inputs and outputs:
+They must also define a set of inputs and outputs:  
 Required components *must* be present in order for a system to run.
 Optional components are not needed to run and will only be valid if they do. .Exists() can be used check this at run time.  
 
