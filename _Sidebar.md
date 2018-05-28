@@ -34,4 +34,4 @@
 
 ## Build System
 - [Project Generation](Generation-of-Visual-Studio-Projects)
-- [New Project](NewProject)
+- [New Project](Creating-a-New-Project)
