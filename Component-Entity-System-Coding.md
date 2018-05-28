@@ -349,8 +349,6 @@ if (inputs.tran.Exists())
 }
 ```
 
-In the case of optional
-
 Inputs can be:  
  - FromSelf - In this entity
  - FromSelfOrParents  - Either in this entity or a parent
