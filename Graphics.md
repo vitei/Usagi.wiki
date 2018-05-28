@@ -135,4 +135,6 @@ There is no define for output bindings so use the standard glsl layout keyword
 
 ```glsl
 layout(location = 0) out vec4 po_vDiffuse;
-```
+```  
+
+Information about higher level rendering can be found in [Scene](Scene), [PostFX](PostFX) and [Particles](Particles)
