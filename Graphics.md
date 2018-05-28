@@ -92,21 +92,22 @@ The PipelineStateDecl includes much more information but all the the declaration
 
 ## Lighting  
 
-Usagi supports both forward and deferred shading (more information on support for these in PostFX). The supported light types are as follows:  
+Usagi supports both forward and deferred shading (more information on support for these in [PostFX](PostFX)).  
+The supported light types are as follows:  
 DirLight (Directional)  
 PointLight (Point)  
 SpotLight (Spot)  
-ProjectionalLight (Projection) 
+ProjectionalLight (Projection)   
 Projection lights are simply cones which project a texture as a light. Apart from the fact that they project a texture they are not dissimilar to a spot light. They might be useful for projects or simply for spot lights where a unique pattern is required.
 
-All light types support shadows. Directional lights use shadows cascades
-Again all shadows were balanced for WiiU/ Switch level hardware and you may find you wish to increase the number of samples and/ or resolution for more modern hardware.
+All light types support shadows. Directional lights use shadows cascades  
+Again all shadows were balanced for WiiU/ Switch level hardware and you may find you wish to increase the number of samples and/ or resolution for more modern hardware.  
 
-For information on spawning lights please see the scene documentation.
+For information on spawning lights please see the scene documentation.  
 
 ## Effects  
 
-Currently effects are defined very simply, a .fx file in the Data\Effects directory
+Currently effects are defined very simply, a .fx file in the Data\Effects directory  
 
 ```
 VS models/fbxdefault_vs
@@ -120,7 +121,7 @@ You can specify the vertex shader, pixel shader, geometry shader (GS) and define
 
 There is currently no intermediate shader language; we primarily targetted GLSL based platforms. In the cases where GLSL was not supported we mirrored all of the required code in the appropriate language.  The version of GLSL being used is 3.3.  
 
-There were some minor differences in the GLSL support between platforms, primarily to do with binding. When specifying binding locations for variables please use the following:
+There were some minor differences in the GLSL support between platforms, primarily to do with binding. When specifying binding locations for variables please use the following:  
 
 ```glsl
 ATTRIB_LOC(0) in vec3 ao_position;   // Attribute bound to location 0
