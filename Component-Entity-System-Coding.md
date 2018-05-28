@@ -352,19 +352,19 @@ if (inputs.tran.Exists())
 In the case of optional
 
 Inputs can be:  
-FromSelf - In this entity  
-FromSelfOrParents  - Either in this entity or a parent  
-FromParents -- In a parent entity  
-FromParentWith -- A parent entity with a specified component  
+ - FromSelf - In this entity
+ - FromSelfOrParents  - Either in this entity or a parent
+ - FromParents - In a parent entity  
+ - FromParentWith - A parent entity with a specified component  
 
-FromParentWith is a templated type, so if you wanted the EntityID of your parent with ModelComponent (which is usually going to be the root entity of a given actor in the world), you would specify:  
+**FromParentWith** is a templated type, so if you wanted the EntityID of your parent with ModelComponent (which is usually going to be the root entity of a given actor in the world), you would specify:  
 ```cpp
-Required<EntityID, FromParentWith<ModelComponent>> baseEntity;
+Required< EntityID, FromParentWith<ModelComponent> > baseEntity;
 ```
 
 This would be useful if you wanted to fire events from a child entity to a specific parent.
 
-Outputs can only be FromSelf for thread safety.
+For thread safety outputs can only be **FromSelf**
 
 You could even separate ConstructWorldMatrix out into two systems, one for entities with parents who also have matrices, and one for those that don't, this can be done by making the parent matrix component Required in the former, and adding the following to the latter:  
 ```
