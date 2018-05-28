@@ -26,7 +26,7 @@ So what does the hierarchy look like.
 That hierarchy drives everything about code design in Usagi.  
 
 Although entities often represent objects and bones in the world they do not have to do so, it is perfectly acceptable (and indeed one of the design principles) to have entities in the tree which are only logically part of the game and which do not represent any physical object or sub-object.  
-One of the constraints we impose for simplicity is to only allow one component of each type per entity, but what if you wanted to update multiple UV sets at different speeds? You can place attach UV modifier into a seperate child entity (they will message the first parent entity with a model component with the new values).
+One of the constraints we impose for simplicity is to only allow one component of each type per entity, but what if you wanted to update multiple UV sets at different speeds? You can attach a UV modifier to a seperate child entity (they will message the first parent entity with a model component with the new values).
 
 ## Components
 
