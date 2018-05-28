@@ -342,7 +342,7 @@ outputs.tran.Modify().rotation = qRot;
 ```
 
 ```cpp
-// Read optional output if present
+// Read optional input if present
 if (inputs.tran.Exists())
 {
     const Quaternionf& qRot = inputs.tran.Force()->rotation;
