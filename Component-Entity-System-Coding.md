@@ -338,7 +338,7 @@ const Quaternionf& qRot = inputs.tran->rotation;
 
 ```cpp
 // Write required output
-outputs.tran.Modfify().rotation = qRot;
+outputs.tran.Modify().rotation = qRot;
 ```
 
 ```cpp
