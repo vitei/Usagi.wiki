@@ -287,7 +287,7 @@ Note the hand_bone will already have a TransformComponent as it was spawned from
   
 ## Systems  
 
-To start with lets look at the most basic and fundamental system, the transform system (which here is renamed ConstructWorldMatrix, as we should do in the code; by convention all systems should be named as an action). The transform system acts 
+To start with lets look at the most basic and fundamental system, the system to generate a world matrix from a local transform. The system takes in a TransformComponent (local space) and produces a MatrixComponent (world space).
 
 ```cpp
 class ConstructWorldMatrix : public System
