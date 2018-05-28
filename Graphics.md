@@ -98,7 +98,7 @@ DirLight (Directional)
 PointLight (Point)  
 SpotLight (Spot)  
 ProjectionalLight (Projection)   
-Projection lights are simply cones which project a texture as a light. Apart from the fact that they project a texture they are not dissimilar to a spot light. They might be useful for projects or simply for spot lights where a unique pattern is required.
+Projection lights are simply cones which project a texture as a light. Apart from the fact that they project a texture they are not dissimilar to a spot light. They might be useful for creating projectors or simply for spot lights where a unique pattern is required.
 
 All light types support shadows. Directional lights use shadows cascades  
 Again all shadows were balanced for WiiU/ Switch level hardware and you may find you wish to increase the number of samples and/ or resolution for more modern hardware.  
