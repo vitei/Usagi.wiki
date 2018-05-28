@@ -240,7 +240,7 @@ Children:   # Add new children
           fFOV: 40.0
 ```
 
-The above is an example of defining a player entity an implicit root entity and an explicit child entity (the camera). Not that there are other implicit entities here - every bone in the model RazorTest is automatically constructed with an Identifier (matching the bone name), TransformComponent, MatrixComponent and BoneComponent.
+The above is an example of defining a player entity an implicit root entity and an explicit child entity (the camera). Note that there are other implicit entities here - every bone in the model RazorTest is automatically constructed with an Identifier (matching the bone name), TransformComponent, MatrixComponent and BoneComponent.
 
 If you wish to override one of these automatically generated entities (or any you have inherited) use the following syntax
 ```yaml
