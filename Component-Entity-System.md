@@ -2,6 +2,35 @@ Usagi is built on a **Hierarchical Component-Entity-System** architecture.  This
 
 This document is intended to be a living document, as many aspects of the design are prone to change.  There are also areas where the implementation is incomplete, so there may be statements which are true in theory, but aren't necessarily true in practice yet. Such comments are highlighted <span class="label label-danger">like this</span>[^1], with a footnote explaining how reality differs.
 
+## Traditional CES approaches
+
+Traditional component entity systems were popularized in the PS3 era, when work had to be distributed between all of the SPUs with jobs. Splitting work in this manner was efficient, but having worked with them they did have a number of shortcomings in terms of creating complex code, and the amount of manual work that was required to manage them; if as a small team we were going to down this road we wanted solutions to both of these issues.  
+
+Most examples of entity systems perform single 1:1 tasks (like updating particle systems), however in our experience most game code (both engine and gameplay) is one-to-many.  
+
+## Usagi's Approach
+
+By introducing a hierarchy we found that we were did not need special case code for interactions between entities.  Although systems only act on a single entity they can read from parent entities (whose update of that system is guaranteed to be finished first).  
+We also introduced messages between systems to handle special events, allowing systems attached to one entity to trigger signals on completely different entities.  Between these two abilities complex interactions were made possible without negatively impacting performance.  
+
+To avoid the amount of manual work setting up a system we designed a system where parallelization candidates could be automatically chosen by looking at overlap of inputs and outputs, as well as by splitting the hierarchy tree. By enforcing a rule that no system could act on components other than in a single entity, and only read from entities directly above it in the tree we ensured that all branches of the tree could be safely updated in parallel. A single priority value is used to ensure the correct ordering where dependencies exist.  
+
+As this the most unique aspect of Usagi we would eventually like to decouple the systems code into a separate library and respository.  
+
+## Hierarchy
+
+Our hierarchy is a tree of entities, going from the root which contains world information right down to each characters finger bones (and even down to the gun nozzle if they are holding one).
+
+So what does the hierarchy look like.
+
+![](images/hierarchy.png)
+
+(Please forgive the quick doodle)
+
+That hierarchy drives everything about code design in Usagi.  
+
+Although entities often represent objects and bones in the world they do not have to do so, it is perfectly acceptable (and indeed one of the design principles) to have entities in the tree which are only logically part of the game and which do not represent any physical object or sub-object.  
+One of the constraints we impose for simplicity is to only allow one component of each type per entity, but what if you wanted to update multiple UV sets at different speeds? You can attach a UV modifier to a seperate child entity (they will message the first parent entity with a model component with the new values).
 # Some background
 
 There has been a general move toward component-based design in the games industry for a while, although people's interpretation of that differs from place to place.  We have adopted quite a "pure" design, whereas others (notably Unity) have taken an approach somewhat closer to traditional object-oriented programming.
