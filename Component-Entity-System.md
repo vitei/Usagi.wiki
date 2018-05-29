@@ -4,6 +4,17 @@ This document is intended to be a living document, as many aspects of the design
 
 ## Traditional CES approaches
 
+There has been a general move toward component-based design in the games industry for a while, although people's interpretation of that differs from place to place.  We have adopted quite a "pure" design, whereas others (notably Unity) have taken an approach somewhat closer to traditional object-oriented programming.
+
+## Links
+
+- **[Evolve Your Hierarchy](http://cowboyprogramming.com/2007/01/05/evolve-your-heirachy/)**
+  This is a good introduction to CES systems, by a guy who retrofitted one into the Tony Hawks games.
+- **[Entity Systems are the Future](http://t-machine.org/index.php/2007/09/03/entity-systems-are-the-future-of-mmog-development-part-1/)**
+  A pretty in-depth series of articles on why Component-Entity-Systems are good, with some ideas about how to implement them.
+- **[Role of systems in entity systems architecture](http://gamedev.stackexchange.com/questions/31473/role-of-systems-in-entity-systems-architecture)**
+  The accepted answer for this question gives a really easy-to-understand analogy for how systems work out whether they should run or not based on what components are associated with a particular entity.  The description given here is the closest I've found to the way that our CES architecture works.
+
 Traditional component entity systems were popularized in the PS3 era, when work had to be distributed between all of the SPUs with jobs. Splitting work in this manner was efficient, but having worked with them they did have a number of shortcomings in terms of creating complex code, and the amount of manual work that was required to manage them; if as a small team we were going to down this road we wanted solutions to both of these issues.  
 
 Most examples of entity systems perform single 1:1 tasks (like updating particle systems), however in our experience most game code (both engine and gameplay) is one-to-many.  
@@ -31,18 +42,8 @@ That hierarchy drives everything about code design in Usagi.
 
 Although entities often represent objects and bones in the world they do not have to do so, it is perfectly acceptable (and indeed one of the design principles) to have entities in the tree which are only logically part of the game and which do not represent any physical object or sub-object.  
 One of the constraints we impose for simplicity is to only allow one component of each type per entity, but what if you wanted to update multiple UV sets at different speeds? You can attach a UV modifier to a seperate child entity (they will message the first parent entity with a model component with the new values).
-# Some background
 
-There has been a general move toward component-based design in the games industry for a while, although people's interpretation of that differs from place to place.  We have adopted quite a "pure" design, whereas others (notably Unity) have taken an approach somewhat closer to traditional object-oriented programming.
 
-## Links
-
-- **[Evolve Your Hierarchy](http://cowboyprogramming.com/2007/01/05/evolve-your-heirachy/)**
-  This is a good introduction to CES systems, by a guy who retrofitted one into the Tony Hawks games.
-- **[Entity Systems are the Future](http://t-machine.org/index.php/2007/09/03/entity-systems-are-the-future-of-mmog-development-part-1/)**
-  A pretty in-depth series of articles on why Component-Entity-Systems are good, with some ideas about how to implement them.
-- **[Role of systems in entity systems architecture](http://gamedev.stackexchange.com/questions/31473/role-of-systems-in-entity-systems-architecture)**
-  The accepted answer for this question gives a really easy-to-understand analogy for how systems work out whether they should run or not based on what components are associated with a particular entity.  The description given here is the closest I've found to the way that our CES architecture works.
 
 ## Design pillars
 
