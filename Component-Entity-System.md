@@ -22,7 +22,7 @@ Traditional component entity systems were popularized in the PS3 era, when work 
 
 Most examples of entity systems perform single 1:1 tasks (like updating particle systems), however in our experience most game code (both engine and gameplay) is one-to-many.  
 
-By introducing a hierarchy we found that we were did not need special case code for interactions between entities.  Although systems only act on a single entity they can read from parent entities (whose update of that system is guaranteed to be finished first).  
+By introducing a hierarchy we found that we were did not need special case code for interactions between entities.  Although systems only act on components belonging to a single entity they can read from components of parent entities (whose update of that system is guaranteed to be finished first).  
 We also introduced messages between systems to handle special events, allowing systems attached to one entity to trigger signals on completely different entities.  Between these two abilities complex interactions were made possible without negatively impacting performance.  
 
 To avoid the amount of manual work setting up a system we designed a system where parallelization candidates could be automatically chosen by looking at overlap of inputs and outputs, as well as by splitting the hierarchy tree. By enforcing a rule that no system could act on components other than in a single entity, and only read from entities directly above it in the tree we ensured that all branches of the tree could be safely updated in parallel. A single priority value is used to ensure the correct ordering where dependencies exist.  
