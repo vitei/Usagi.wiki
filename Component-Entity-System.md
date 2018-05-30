@@ -6,6 +6,10 @@ This document is intended to be a living document, as many aspects of the design
 
 There has been a general move toward component-based design in the games industry for a while, although people's interpretation of that differs from place to place.  We have adopted quite a "pure" design, whereas others (notably Unity) have taken an approach somewhat closer to traditional object-oriented programming.
 
+Traditional component entity systems were popularized in the PS3 era, when work had to be distributed between all of the SPUs with jobs. Splitting work in this manner was efficient, but having worked with them they did have a number of shortcomings in terms of creating complex code, and the amount of manual work that was required to manage them; if as a small team we were going to down this road we wanted solutions to both of these issues.  
+
+Most examples of entity systems perform single 1:1 tasks (like updating particle systems), however in our experience most game code (both engine and gameplay) is one-to-many.  
+
 ## Links
 
 - **[Evolve Your Hierarchy](http://cowboyprogramming.com/2007/01/05/evolve-your-heirachy/)**
@@ -15,9 +19,6 @@ There has been a general move toward component-based design in the games industr
 - **[Role of systems in entity systems architecture](http://gamedev.stackexchange.com/questions/31473/role-of-systems-in-entity-systems-architecture)**
   The accepted answer for this question gives a really easy-to-understand analogy for how systems work out whether they should run or not based on what components are associated with a particular entity.  The description given here is the closest I've found to the way that our CES architecture works.
 
-Traditional component entity systems were popularized in the PS3 era, when work had to be distributed between all of the SPUs with jobs. Splitting work in this manner was efficient, but having worked with them they did have a number of shortcomings in terms of creating complex code, and the amount of manual work that was required to manage them; if as a small team we were going to down this road we wanted solutions to both of these issues.  
-
-Most examples of entity systems perform single 1:1 tasks (like updating particle systems), however in our experience most game code (both engine and gameplay) is one-to-many.  
 
 ## Usagi's Approach
 
