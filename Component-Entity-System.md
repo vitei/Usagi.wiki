@@ -8,8 +8,6 @@ There has been a general move toward component-based design in the games industr
 
 Traditional component entity systems were popularized in the PS3 era, when work had to be distributed between all of the SPUs with jobs. Splitting work in this manner was efficient, but having worked with them they did have a number of shortcomings in terms of creating complex code, and the amount of manual work that was required to manage them; if as a small team we were going to down this road we wanted solutions to both of these issues.  
 
-Most examples of entity systems perform single 1:1 tasks (like updating particle systems), however in our experience most game code (both engine and gameplay) is one-to-many.  
-
 ## Links
 
 - **[Evolve Your Hierarchy](http://cowboyprogramming.com/2007/01/05/evolve-your-heirachy/)**
@@ -21,6 +19,8 @@ Most examples of entity systems perform single 1:1 tasks (like updating particle
 
 
 ## Usagi's Approach
+
+Most examples of entity systems perform single 1:1 tasks (like updating particle systems), however in our experience most game code (both engine and gameplay) is one-to-many.  
 
 By introducing a hierarchy we found that we were did not need special case code for interactions between entities.  Although systems only act on a single entity they can read from parent entities (whose update of that system is guaranteed to be finished first).  
 We also introduced messages between systems to handle special events, allowing systems attached to one entity to trigger signals on completely different entities.  Between these two abilities complex interactions were made possible without negatively impacting performance.  
