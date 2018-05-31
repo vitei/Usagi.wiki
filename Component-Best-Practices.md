@@ -15,7 +15,7 @@ action (thus, verbs), and components as adding properties and data to an entity
 (thus nouns, or in some cases adjectives).  Sometimes there is a one-to-one
 mapping between components and systems, but often there isn't.  Systems may use
 multiple components to achieve their purpose, and a single component is likely
-to use multiple systems.  For this reason, there is no need to give systems and
+to be used by multiple systems.  For this reason, there is no need to give systems and
 components the same name, and in fact in some cases if is detrimental as it
 discourages the flexible reuse the component system is intended to provide.
 
