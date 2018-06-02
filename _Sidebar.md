@@ -3,10 +3,10 @@
 - [Contributors](Contributors)
 
 ## General coding
-- [Component Entity System](Component-entity-system)
-- [CES Best Practices](component-best-practices)
-- [CES coding](Component-entity-system-coding)
-- [CES TODOs](component-system-todos)
+- [Component Entity System](Component-Entity-System)
+- [CES Best Practices](Component-Best-Practices)
+- [CES coding](Component-Entity-System-Coding)
+- [CES TODOs](Component-System-Todos)
 - [LUA Scripting](Scripting)
 - [Coding Standards](coding-standards)
 - [Platform specific code](Platform-Specific-Code)
