@@ -5,13 +5,13 @@ There is no aim to expand the scope of the engine, the current aims are as follo
  - Resolve known issues
  - Target more modern hardware.  
 
-## 0.1 Initial public release (current)
+## 0.1 Initial public release 
 
 All platform specific code removed  
 Simple example demo (for usage only)  
 Documentation first pass
 
-## 0.15 Code Cleanup
+## 0.15 Code Cleanup (current)
 
 Prevent GetComponent being called during signals  
 Automated construction of new projects (project templates, build files, etc)  
