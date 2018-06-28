@@ -212,6 +212,16 @@ Children:   # Add new children
 
 The above is an example of defining a player entity an implicit root entity and an explicit child entity (the camera). Note that there are other implicit entities here - every bone in the model RazorTest is automatically constructed with an Identifier (matching the bone name), TransformComponent, MatrixComponent and BoneComponent.
 
+Initializer events are events to be fired off when the entity is spawned.
+```yaml
+    InitializerEvents:
+      - SetFieldOfView:
+          fFOV: 40.0
+```
+
+These allow us to send one time events on creation rather than padding components with initialization data.  
+For example you may want to override a color for a model on a particular material - this is a feature already supported by events in runtime, so rather than doing something like adding an array of colors you want to set you just add an event for each color that you wish to override when the model is spawned.
+
 If you wish to override one of these automatically generated entities (or any you have inherited) use the following syntax
 ```yaml
 Overrides:
