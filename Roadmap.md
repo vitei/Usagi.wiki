@@ -25,7 +25,7 @@ Complete the switch from OpenGL to Vulkan
 
 gltf Model support  
 Resource pak files with dependencies listed.  
-ResourceMgr no longer a singleton
+ResourceMgr no longer a singleton  
 Audio Tool updated to use XAudio2  
 Audio Tool public release  
 AI Tool public release  
