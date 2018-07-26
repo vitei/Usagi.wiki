@@ -46,8 +46,8 @@ Improved shadows
 ## 0.6 Multi-threading
 
 Threaded resource loading  
-Update systems code to run on as many cores as available
-Physics code moved to a fixed time step thread
+Update systems code to run on as many cores as available  
+Physics code moved to a fixed time step thread  
 
 ## 0.7 Potential candidate for external projects
 
