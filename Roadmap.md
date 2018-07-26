@@ -26,12 +26,15 @@ Complete the switch from OpenGL to Vulkan
 gltf Model support  
 Resource pak files with dependencies listed.  
 ResourceMgr no longer a singleton  
+
+## 0.4 Tools
+
 Audio Tool updated to use XAudio2  
 Audio Tool public release  
 AI Tool public release  
 New particle editor release
 
-## 0.4 Rendering Improvements
+## 0.5 Rendering Improvements
 
 Gamma correction  
 Ambient occlusion  
@@ -40,13 +43,13 @@ Improved bloom
 Improved particles  
 Improved shadows
 
-## 0.5 Multi-threading
+## 0.6 Multi-threading
 
 Threaded resource loading  
 Update systems code to run on as many cores as available
 Physics code moved to a fixed time step thread
 
-## 0.6 Potential candidate for external projects
+## 0.7 Potential candidate for external projects
 
 AI tool extensible with per-project behaviours  
 Level Editor running the Usagi engine internally  
