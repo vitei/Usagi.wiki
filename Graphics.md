@@ -117,6 +117,35 @@ DEFINES DEFERRED_SHADING
 
 You can specify the vertex shader, pixel shader, geometry shader (GS) and defines to be passed in when compiling. Defines allow you to use the same shader for multiple effects.  
 
+On the Vulkan branch (which should be merged into master shortly) the old text files have been replaced with yml effect pak definitions.
+
+```yml
+Effects:
+  - { name: DirBase, vert: deferred/directional, frag: deferred/directionalbase }
+  - { name: PointNoSpec, vert: deferred/pointlight_pos, frag: deferred/pointlightnospec }
+  - { name: PointPos, vert: deferred/pointlight_pos_only, frag: deferred/pos_only  }
+  - { name: SpotPos, vert: deferred/spotlight_pos_only, frag: deferred/pos_only  }
+  - name: DirExtraShadow
+    vert: deferred/directional
+    frag: deferred/directionalshadowpass  
+    has_default: false
+    define_sets:
+      -  name: "1"
+         defines: LIGHT_INDEX=1
+      -  name: "2"
+         defines: LIGHT_INDEX=2
+      -  name: "3"
+         defines: LIGHT_INDEX=3
+      -  name: "4"
+         defines: LIGHT_INDEX=4    
+```
+
+Effects in this format can specify multiple define sets for the same shaders. The resulting effect name is:  
+PakName.EffectName.DefineSetName  
+A default effect with no defines specified will be created, and named PakName.EffectName unless has_default is set to false in the effect definition file
+
+At a later point in development these files should be merged with the definition files currently being used by the model material system which list attributes and detail bound descriptor sets. Ideally these details would be automatically injected into the shader code to avoid duplicating the definitions.
+
 ## Shader Code  
 
 There is currently no intermediate shader language; we primarily targetted GLSL based platforms. In the cases where GLSL was not supported we mirrored all of the required code in the appropriate language.  The version of GLSL being used is 3.3.  
