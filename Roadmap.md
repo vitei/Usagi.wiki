@@ -24,6 +24,7 @@ Complete the switch from OpenGL to Vulkan
 ## 0.3 Resource Creation and loading
 
 gltf Model support  
+Support for data driven effect descriptors / vertex attributes
 Resource pak files with dependencies listed.  
 ResourceMgr no longer a singleton  
 
