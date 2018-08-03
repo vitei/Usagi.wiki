@@ -1,9 +1,6 @@
 # Project Creation
 
-We recommend holding off on creating new projects until 0.2 is merged into master.
-
-As of version 0.2 Usagi will include a template for a new project.  
-This rakefile is in Usagi/Templates.  
+This rakefile to create a new project is in Usagi/Templates.  
 
 1. Create a directory where you wish to create your new project  
 
