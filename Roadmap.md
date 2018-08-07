@@ -1,4 +1,4 @@
-There is no aim to expand the scope of the engine from it's current lightweight form, the feature sets are intentionally modest. The current aim is just to bring the engine into a polished state for the kind of titles it was designed for:
+There is no aim to expand the scope of the engine from it's current lightweight form, the feature sets are intentionally modest. The current aim is just to bring the engine into a polished state for the kind of titles it was designed for. The main focus of continued work is in the following areas:  
  - Open source the full tool set
  - Replace tools removed when open sourcing the project
  - Make use of multiple threads
