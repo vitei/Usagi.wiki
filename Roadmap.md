@@ -42,7 +42,7 @@ Ambient occlusion
 Physically based rendering  
 Improved bloom  
 Improved particles  
-Improved shadows
+Improved shadows  
 Custom per game post process effects
 
 ## 0.6 Multi-threading
