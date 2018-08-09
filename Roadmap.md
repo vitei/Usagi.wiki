@@ -43,7 +43,6 @@ Physically based rendering
 Improved bloom  
 Improved particles  
 Improved shadows  
-Custom per game post process effects
 
 ## 0.6 Multi-threading
 
@@ -54,6 +53,7 @@ Physics code moved to a fixed time step thread
 ## 0.7 Potential candidate for external projects
 
 AI tool extensible with per-project behaviours  
+Custom per game post process effects  
 Level Editor running the Usagi engine internally  
 Creation of entity hierarchies using the Level Editor  
 Replacement UI system  
