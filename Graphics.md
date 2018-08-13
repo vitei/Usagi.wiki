@@ -5,9 +5,11 @@ The graphics library is only for low level rendering code, this document assumes
 Although Usagi was targetting the 3DS for the majority of its development this doesn't mean the graphics library is dated; the team manually wrote out gpu command lists rather than using any of the existing APIs in order to ensure that we could design in a more modern manner. The Usagi graphics code at this point should appear familiar to anyone experienced with either modern APIs. It began life as a DirectX11 style interface but has been updated to more closely match Vulkan (although some design choices from the former still persist in the code base).
 This actually worked out extremely well; pre-creating command lists for entire pipeline states allowed us to render far more models than with the middleware we had used on prior titles.
 
-Unfortunately as the PC was not the priority the windows implementation still uses OpenGL behind the scenes, and features such as render passes which were not of any benefit to the 3DS implementation remain unfinished.
+As the PC was not the priority the windows implementation used OpenGL behind the scenes. It has since been converted to use Vulkan, but it has not been extensively tested.
 
-It is currently one of the highest priorities to switch Usagi over to Vulkan.
+To switch to building for OpenGL:  
+Change add "_ogl" to Tools\bin\platform.win.rb, and remove _vulkan.
+In Engine\Common\_win\Common_ps.h comment out the USE_VULKAN define.  
 
 ## Co-ordinate system
 
