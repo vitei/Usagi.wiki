@@ -8,7 +8,7 @@ This actually worked out extremely well; pre-creating command lists for entire p
 As the PC was not the priority the windows implementation used OpenGL behind the scenes. It has since been converted to use Vulkan, but it has not been extensively tested.
 
 To switch to building for OpenGL:  
-Change add "_ogl" to Tools\bin\platform.win.rb, and remove _vulkan.
+Change add "_ogl" to Tools\bin\platform.win.rb, and remove _vulkan.  
 In Engine\Common\_win\Common_ps.h comment out the USE_VULKAN define.  
 
 ## Co-ordinate system
