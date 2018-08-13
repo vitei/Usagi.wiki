@@ -47,9 +47,8 @@ The simplest draw loop which only uses an immediate context might look like this
    pDevice->Begin();
    pImmContext->Begin(true);
 
-   // Set the render target (render target includes references to all color and depth targets)
+   // Set the render target (render target contains a render pass which specifies which buffers should be cleared)
    pImmContext->SetRenderTarget(pTarget);
-   pImmContext->ClearRenderTarget(RenderTarget::CLEAR_FLAG_COLOR_0);
 
    // DO DRAWING CODE
 
