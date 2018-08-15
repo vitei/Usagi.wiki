@@ -4,7 +4,7 @@ The rakefile to create a new project is in Usagi/Templates.
 
 1. Create a directory where you wish to create your new project  
 
-1. Either check-out Usagi to this directory or add it as a submodule to a repository created in that directory
+1. Either check-out Usagi to this directory or add it as a submodule to a repository created in that directory  
   The engine should always be placed in a folder named 'Usagi' (case sensitive)
 
 1. In a command terminal go the following:
