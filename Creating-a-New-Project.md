@@ -1,6 +1,6 @@
 # Project Creation
 
-This rakefile to create a new project is in Usagi/Templates.  
+The rakefile to create a new project is in Usagi/Templates.  
 
 1. Create a directory where you wish to create your new project  
 
