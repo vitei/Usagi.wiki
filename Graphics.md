@@ -108,17 +108,7 @@ For information on spawning lights please see the scene documentation.
 
 ## Effects  
 
-Currently effects are defined very simply, a .fx file in the Data\Effects directory  
-
-```
-VS models/fbxdefault_vs
-PS models/fbxdefault_ps
-DEFINES DEFERRED_SHADING
-```
-
-You can specify the vertex shader, pixel shader, geometry shader (GS) and defines to be passed in when compiling. Defines allow you to use the same shader for multiple effects.  
-
-On the Vulkan branch (which should be merged into master shortly) the old text files have been replaced with yml effect pak definitions.
+The old text files have been replaced with yml effect pak definitions.
 
 ```yml
 Effects:
