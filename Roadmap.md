@@ -11,13 +11,13 @@ All platform specific code removed
 Simple example demo (for usage only)  
 Documentation first pass
 
-## 0.15 Code Cleanup (current)
+## 0.15 Code Cleanup
 
 Prevent GetComponent being called during signals  
 Automated construction of new projects (project templates, build files, etc)  
 Alter build system to find platform specific code in other repositories  
 
-## 0.2 Vulkan
+## 0.2 Vulkan (current)
 
 Complete the switch from OpenGL to Vulkan  
 
