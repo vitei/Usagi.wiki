@@ -36,7 +36,7 @@ The one inescapable downside to a hierarchical design is that when an entity hig
 Finally the tool set was always quite limited:  
  - Animation state graphs had to be written in yaml  
  - Entity definitions also had to be defined in yaml 
- - Designers had no visibility as to which systems would run as a result adding components  
+ - Designers had no visibility as to which systems would run as a result of adding components  
  - There was no real time debugging for the AI behaviour trees
  - Particle editor was very basic and couldn't handle subfolders
 
