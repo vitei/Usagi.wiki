@@ -28,7 +28,7 @@ ModelComponent:
 ```
 
 
-Now lets take a look at whats going on with the options. The three options indicate that there will be templated functions defined in C++ for this class (these allow us to create runtime data; in the case of a model that is the pointer to the model). 
+Now lets take a look at whats going on with the options. The three options indicate that there will be templated functions defined in C++ for this class (these allow us to create runtime data; in the case of a model that is the pointer to the model). For example the option has_onactivate means that a template specialization of OnActivate for that component type will be declared in C++.
 
 In order to have this C++ runtime specific data you should specify in the proto file where the runtime data struct will be defined, e.g.  
 
