@@ -28,6 +28,7 @@ Support for data driven effect descriptors / vertex attributes
 Resource pak files with dependencies listed  
 Exceptions and better error handling in conversion tools   
 ResourceMgr no longer a singleton  
+Faster graphics state creation (currently duplicate states avoided with with an optimized comparison)  
 
 ## 0.4 Tools
 
