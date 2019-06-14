@@ -35,7 +35,7 @@ Faster graphics state creation (currently duplicate states avoided with with an 
 Audio Tool updated to use XAudio2  
 Audio Tool public release  
 AI Tool public release  
-New particle editor release
+New particle editor release  
 
 ## 0.5 Rendering Improvements
 
