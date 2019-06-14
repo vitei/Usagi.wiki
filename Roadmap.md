@@ -36,6 +36,7 @@ Audio Tool updated to use XAudio2
 Audio Tool public release  
 AI Tool public release  
 New particle editor release  
+Model material editor  
 
 ## 0.5 Rendering Improvements
 
