@@ -23,20 +23,17 @@ Complete the switch from OpenGL to Vulkan
 
 ## 0.3 Resource Creation and loading
 
-gltf Model support  
 Support for data driven effect descriptors / vertex attributes  
 Resource pak files with dependencies listed  
 Exceptions and better error handling in conversion tools   
 ResourceMgr no longer a singleton  
-Faster graphics state creation (currently duplicate states avoided with with an optimized comparison)  
 
 ## 0.4 Tools
 
 Audio Tool updated to use XAudio2  
 Audio Tool public release  
 AI Tool public release  
-New particle editor release  
-Model material editor  
+New particle editor release   
 
 ## 0.5 Rendering Improvements
 
@@ -51,7 +48,6 @@ Improved shadows
 
 Threaded resource loading  
 Update systems code to run on as many cores as available  
-Physics code moved to a fixed time step thread  
 
 ## 0.7 Potential candidate for external projects
 
@@ -60,6 +56,11 @@ Custom per game post process effects
 Level Editor running the Usagi engine internally  
 Creation of entity hierarchies using the Level Editor  
 Replacement UI system  
+
+## 0.8 Optimization
+
+Physics code moved to a fixed time step thread  
+Faster graphics state creation (currently duplicate states avoided with with an optimized comparison)  
 
 ## 1.0 Tested and documented  
 
