@@ -2,7 +2,7 @@ Ayataka is the model converter for Usagi, it was designed to be able to handle a
 
 It is the oldest tool in Usagi, and whilst it has been updated to use the protocol buffer files it is dependent on building the game first. 
 
-Ayataka produces both the renderable data and the 
+Ayataka produces both the renderable data and the collision data.  
 As any entity definition including a model automatically creates sub entities for all of the bones in a model ayataka should convert all models before processing these hierarchies (not presently the case and is causing dependency issues). It exports the bone hierarchy as an xml so that regardless of the model format the same data format is available for bones.  
 
 Currently only FBX is supported (we hope to add gltf support shortly), and the FBX SDK must to installed to make use of it.  
