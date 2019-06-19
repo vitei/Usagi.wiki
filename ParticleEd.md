@@ -1,4 +1,4 @@
-The original particle editor was the first tool created for Usagi; something was needed quickly and in time for a demo (the editor and original particle editor were knocked up in only two weeks). The quickest way to get it up and running was determined to be IMGUI.  
+The original particle editor was the first tool created for Usagi; something was needed quickly and in time for a demo (the editor and original particle system were knocked up in only two weeks by one developer). The quickest way to get it up and running was determined to be IMGUI.  
 
 ![](images/particleed.png)
 
