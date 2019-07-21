@@ -12,9 +12,13 @@ At the request of the artists everything was put onto a single page so they coul
 
 As so often happens a temporary tool became the corner stone of our development. A replacement tool using the ATF libraries is in an almost complete state. 
 
-You can change your preview angle and distance by holding down **Alt** and using the mouse.   
+You can change your preview angle and distance by holding down **Alt** and using the mouse (mouse wheel to zoom, right mouse to pan, left mouse to rotate).   
 
-There are two preview modes, Effect and Emitter which you can switch between freely.
+You can test ribbon trails by moving the emitter with the gamepad sticks.  
+
+There are two preview modes, Effect and Emitter which you can switch between freely.  
+
+In the 0.3 branch the model loader is working again so you can compare effects against models for a sense of scale.  
 
 ## Effects
 
