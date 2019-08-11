@@ -45,6 +45,7 @@ Improved shadows
 ## 0.6 Multi-threading
 
 Threaded resource loading  
+Entities referenced by ID
 Update systems code to run on as many cores as available  
 
 ## 0.7 Potential candidate for external projects
