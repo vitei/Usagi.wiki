@@ -68,9 +68,12 @@ More detailed documentation
 
 ## 1.1 Quality of life improvements
 
-Model material editor 
-New particle editor release   
 Exceptions and better error handling in conversion tools   
 Custom per game post process effects  
 
+## 1.2 Extended toolset
 
+Model material editor  
+Entity hierarchy editor (either separate tool to level editor or sub window)  
+UI Editor  
+New particle editor release   
