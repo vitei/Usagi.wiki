@@ -122,7 +122,7 @@ All variables in a class should either be protected or private (and usually priv
 
 ## Member initialization
 
-Member variables should be initialized in the order they are defined in the header through initializer lists rather than in the constructor. Please not that this is not currently the case and most variables are initialized in constructors.
+Member variables should be initialized in the order they are defined in the header through initializer lists rather than in the constructor. Please note that this is not currently the case and most variables are initialized in constructors.
 
 Struct variables may be make use of class member initializers, e.g.
 ```cpp
