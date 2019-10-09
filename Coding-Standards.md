@@ -22,8 +22,8 @@ u - unsigned integer
 i - signed integer   
 p - pointer  
 f - float   
-d - double
-r - real (either float or double depending on specified precision)
+d - double  
+r - real (either float or double depending on specified precision)  
 e - enum  
 v - vector  
 m - matrix  
