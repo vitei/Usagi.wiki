@@ -22,10 +22,14 @@ u - unsigned integer
 i - signed integer   
 p - pointer  
 f - float   
+d - double
+r - real (either float or double depending on specified precision)
 e - enum  
 v - vector  
 m - matrix  
 q - quaternion rotation  
+
+real is currently float32 but has been added in the hopes that the engine can in the future optionally be built with 64bit precision floating point maths. Always cast from real to double/ float as its precision should never be assumed.
 
 You can combine p and the others, however p should always come first, e.g.:  
 ```cpp
@@ -155,7 +159,15 @@ typedef float              float32;
 typedef double             float64;
 typedef size_t             memsize;
 typedef HWND               WindHndl;
+
+// Should start using these for areas where we want to be able to specify precision globally
+typedef float		   real;	
+typedef int		   sint;
+typedef unsigned int	   uint;
+typedef size_t             memsize;
 ```
+
+Going forward real, sint and uint should be the default variable types except where the size of the variable is relevant.
 
 Enums should be strongly typed, and there size specified for cross platform consistency. Please not this is not currently the case, but should be observed for all new additions.
 
