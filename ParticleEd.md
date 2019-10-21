@@ -3,26 +3,18 @@ The original particle editor was the first tool created for Usagi; something was
 ![](images/particleed.png)
 
 The executable is available at Tools/bin/ParticleEditor.exe, but it is probably wisest to build it as required.
-It is currently in a fairly buggy state, but has been kept in working condition until its replacement is ready.
-Most of the parameters should be self explanatory. It can only save and load from a set directory and you must build the game after copying over textures to ensure that the particle editor can load them.  
+It is currently in a fairly buggy state, but an updated version is coming in v0.3. This document assumes you are using that version.  
+Most of the parameters should be self explanatory but the new version includes tooltips.  
 
+A replacement tool using the ATF libraries was in an almost complete state, however as Sony seems to have abandoned those tools we are instead improving the original tool (we are moving away from ATF where possible).  
 
-At the request of the artists everything was put onto a single page so they could see all the options at once (this means you need a monitor with a decent resolution to be able to use it).  
-
-
-As so often happens a temporary tool became the corner stone of our development. A replacement tool using the ATF libraries is in an almost complete state. 
-
-You can change your preview angle and distance by holding down **Alt** and using the mouse (mouse wheel to zoom, right mouse to pan, left mouse to rotate).   
+You can change your preview angle and distance by putting your mouse over a preview window and holding down **Alt** and using the mouse (mouse wheel to zoom, right mouse to pan, left mouse to rotate).   
 
 You can test ribbon trails by moving the emitter with the gamepad sticks.  
 
-There are two preview modes, Effect and Emitter which you can switch between freely.  
-
-In the 0.3 branch the model loader is working again so you can compare effects against models for a sense of scale.  
+Preview windows allow you to select models to draw so get a sense of scale.  
 
 ## Effects
-
-To view the effect being edited you must set the preview mode to effect in the preview window at the top left of the screen.
 
 All of the effect parameters are on the left hand side
  - Preload: The number of instances to keep in memory so allocations aren't done per instance
@@ -40,8 +32,6 @@ For each emitter if you expand their parameters you can set their:
 ## Emitters
 
 All of the emitter parameters are on the right.  
-
-To view the emitter being edited you must set the preview mode to emitter in the preview window in the top left of the screen.
 
 ### File
 
