@@ -20,7 +20,6 @@ The following is a brief overview of the programmers who contributed to the part
     - Networking 
     - Physics
  - Akintunde Omitowoju
-    - Replacement particle editor
     - Engine code
  - Iguchi Shintaro
     - Tools
