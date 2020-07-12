@@ -7,24 +7,26 @@ There is no aim to expand the scope of the engine from it's current lightweight 
 
 ## 0.1 Initial public release 
 
-All platform specific code removed  
-Simple example demo (for usage only)  
-Documentation first pass
+~~All platform specific code removed~~  
+~~Simple example demo (for usage only)~~  
+~~Documentation first pass~~
 
 ## 0.15 Code Cleanup
 
-Prevent GetComponent being called during signals  
-Automated construction of new projects (project templates, build files, etc)  
-Alter build system to find platform specific code in other repositories  
+~~Prevent GetComponent being called during signals  ~~
+~~Automated construction of new projects (project templates, build files, etc)~~  
+~~Alter build system to find platform specific code in other repositories~~  
 
 ## 0.2 Vulkan (current)
 
-Complete the switch from OpenGL to Vulkan  
+~~Complete the switch from OpenGL to Vulkan~~  
 
 ## 0.3 Resource Creation and loading
 
-Support for data driven effect descriptors / vertex attributes  
-Resource pak files with dependencies listed  
+Improved Vulkan stability
+~~Remove all validation warnings~~
+~~Support for data driven effect descriptors / vertex attributes~~  
+~~Resource pak files with dependencies listed~~  
 ResourceMgr no longer a singleton  
 
 ## 0.4 Tools
@@ -36,7 +38,7 @@ AI Tool public release
 ## 0.5 Rendering Improvements
 
 Gamma correction  
-Ambient occlusion  
+~~Ambient occlusion~~  
 Physically based rendering  
 Improved bloom  
 Improved particles  
