@@ -24,7 +24,7 @@ There is no aim to expand the scope of the engine from it's current lightweight 
 ## 0.3 Resource Creation and loading
 
 Improved Vulkan stability  
-~~Remove all validation warnings~~
+~~Remove all validation warnings~~  
 ~~Support for data driven effect descriptors / vertex attributes~~  
 ~~Resource pak files with dependencies listed~~  
 ResourceMgr no longer a singleton  
