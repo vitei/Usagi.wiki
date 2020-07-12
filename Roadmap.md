@@ -47,6 +47,7 @@ Improved shadows
 ## 0.6 Multi-threading
 
 Threaded resource loading  
+Threaded GPU command list generation  
 Entities referenced by ID  
 Update systems code to run on as many cores as available  
 
