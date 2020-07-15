@@ -16,8 +16,10 @@ Where effect flags is a bit field specifying the effects you want your game to s
  - EFFECT_DEFERRED_SHADING - [Deferred Shading](https://en.wikipedia.org/wiki/Deferred_shading)
  - EFFECT_SKY_FOG - A skysphere using a cube map which blends in with the geometry based on distance
  - EFFECT_SMAA - [Enhanced Subpixel Morphological Antialiasing](http://www.iryoku.com/smaa/)
+ - EFFECT_SSAO - [Adaptive Screen Space Ambient Occlusion](https://software.intel.com/content/www/us/en/develop/articles/adaptive-screen-space-ambient-occlusion.html)
 
 Motion blur was broken when making changes to the graphics library and is not currently available  
+Note that you may have to alter the default values for SSAO at this time to get it to work (they are calibrated to a rather large scene scale)  
 
 The effects you pass in will be enabled by default, but you can change which effects are enabled at run time with:  
 
