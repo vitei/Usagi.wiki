@@ -60,7 +60,6 @@ Replacement UI system
 
 ## 0.8 Optimization
 
-Physics code moved to a fixed time step thread  
 Faster graphics state creation (currently duplicate states avoided with with an optimized comparison)  
 
 ## 1.0 Tested and documented  
