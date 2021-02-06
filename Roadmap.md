@@ -61,6 +61,7 @@ Replacement UI system
 ## 0.8 Optimization
 
 Faster graphics state creation (currently duplicate states avoided with with an optimized comparison)  
+Reduce draw calls (model instancing, shared particle buffers etc)
 
 ## 1.0 Tested and documented  
 
