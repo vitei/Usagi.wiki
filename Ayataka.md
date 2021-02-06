@@ -13,7 +13,9 @@ translucent
 depth  
 omni_depth  
 
-Omni-depth is a special case for point light shadows where the shader is expected to send the same model to six different render targets in a single pass.
+Omni-depth is a special case for point light shadows where the shader is expected to send the same model to six different render targets in a single pass.  
+
+Additionally you must have support for skeletal animation, usually through the use of a define set in the material definition. If the model is not static then the skeletal variation ".skel" will be used.  
 
 You can accomplish this using the defines system, or by creating a completely separate effect within the same effect pack.  
 
@@ -33,7 +35,7 @@ vec4 specular
 vec4 reflection  
 float reflectionfactor  
 
-You are not required to provided all variables in your effect, they are just there for convenience.
+You are not required to provide all or any variables in your effect, they are just there for convenience.
 
 If you do not wish to use the defaults you should add a yml file in the following format to the same directory as the .fbx. Please see the EnumTables in MaterialOverrides.cpp for acceptable syntax   
 
