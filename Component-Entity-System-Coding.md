@@ -334,13 +334,20 @@ Inputs can be:
  - FromSelfOrParents  - Either in this entity or a parent
  - FromParents - In a parent entity  
  - FromParentWith - A parent entity with a specified component  
+ - FromUnderCompInc - Either in this entity or a parent entity upto and including one with the specified component
 
-**FromParentWith** is a templated type, so if you wanted the EntityID of your parent with ModelComponent (which is usually going to be the root entity of a given actor in the world), you would specify:  
+**FromParentWith** and **FromUnderCompInc** are templated types, so if you wanted the EntityID of your parent with ModelComponent (which is usually going to be the root entity of a given actor in the world), you would specify:  
 ```cpp
 Required< EntityID, FromParentWith<ModelComponent> > baseEntity;
 ```
 
-This would be useful if you wanted to fire events from a child entity to a specific parent.
+This would be useful if you wanted to fire events from a child entity to a specific parent.  
+
+
+**FromUnderCompInc*** is a new type used to separate one hierarchy attached to another. The specified component acts as a stopper, saying to look at parents until you find one with the specified component and no further (in this case so that you don't try using an animated parents animation component on a static model component).  
+```cpp
+Required<ModelAnimComponent, FromUnderCompInc<ModelComponent> >	anim;
+```
 
 For thread safety outputs can only be **FromSelf**
 
