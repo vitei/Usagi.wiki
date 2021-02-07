@@ -161,6 +161,26 @@ Then in the effect definition you can specify the constant buffers, input attrib
           - { type: int, name: iCurrentFrame,    count: 1, default: 0 }   
 ```
 
+This is entirely optional, you can specify the attribute layouts, and constant buffer layouts in C++ if you would rather:
+
+```cpp
+static const DescriptorDeclaration g_descriptorGBuffer[] =
+{
+	DESCRIPTOR_ELEMENT(0,	DESCRIPTOR_TYPE_COMBINED_IMAGE_SAMPLER, 1, SHADER_FLAG_PIXEL),
+	DESCRIPTOR_ELEMENT(1,	DESCRIPTOR_TYPE_COMBINED_IMAGE_SAMPLER, 1, SHADER_FLAG_PIXEL),
+	DESCRIPTOR_END()
+};
+
+static const VertexElement g_instanceVertex[] =
+{
+	VERTEX_DATA_ELEMENT_NAME(1, Debug3D::SphereData, vPos, VE_FLOAT, 4, false),
+	VERTEX_DATA_ELEMENT_NAME(2, Debug3D::SphereData, vColor, VE_FLOAT, 4, false),
+	VERTEX_DATA_END()
+};
+```
+
+But if you specify this data in an effect file then it saves you having the adjust mirror the variables in two locations, you can instead use CustomEffectRuntime and then use the templated SetVariable function to set constant set data.  
+
 ## Shader Code  
 
 There is currently no intermediate shader language; we primarily targetted GLSL based platforms. In the cases where GLSL was not supported we mirrored all of the required code in the appropriate language.  The version of GLSL being used is 3.3.  
