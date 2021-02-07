@@ -135,7 +135,31 @@ Effects in this format can specify multiple define sets for the same shaders. Th
 PakName.EffectName.DefineSetName  
 A default effect with no defines specified will be created, and named PakName.EffectName unless has_default is set to false in the effect definition file
 
-At a later point in development these files should be merged with the definition files currently being used by the model material system which list attributes and detail bound descriptor sets. Ideally these details would be automatically injected into the shader code to avoid duplicating the definitions.
+As of 0.3 you also have the option of specifying the bindings within these files. 
+
+In order to do this place the following line after your includes.
+```glsl
+// <<GENERATED_CODE>>
+```
+
+Then in the effect definition you can specify the constant buffers, input attributes and textures:
+
+```yml
+  Mouse:
+    Attributes:
+      - { index: 0, name: ao_position, hint: "position", type: vec3 } 
+      - { index: 1, name: ao_size, hint: "size", type: vec2 }
+      - { index: 2, name: ao_texcoordRng, hint: "tex", type: vec4 }
+      - { index: 3, name: ao_color, hint: "color", type: vec4 }
+    Samplers:
+      - { index: 0, hint: "Color", default: "Textures/white" }     
+    ConstantDefs:      
+      - binding: Material
+        shaderType: VS
+        Variables:
+          - { type: int, name: iFrameCount,      count: 1, default: 1} 
+          - { type: int, name: iCurrentFrame,    count: 1, default: 0 }   
+```
 
 ## Shader Code  
 
