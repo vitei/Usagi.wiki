@@ -179,7 +179,7 @@ static const VertexElement g_instanceVertex[] =
 };
 ```
 
-But if you specify this data in an effect file then it saves you having the adjust mirror the variables in two locations, you can instead use CustomEffectRuntime and then use the templated SetVariable function to set constant set data.  
+But if you specify this data in an effect file then it saves you having to mirror the variables in two locations, you can instead use CustomEffectRuntime and then use the templated SetVariable function to set constant set data.  
 
 ## Shader Code  
 
