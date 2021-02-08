@@ -28,7 +28,7 @@
 ## Tools  
 - [Tool Authoring](Tool-Development)
 - [Audio Tool](Audio-Tool)
-- [Model Converter](Ayataka - Model Converter)
+- [Model Converter](Ayataka)
 - [Particle Editor](ParticleEd)
 
 
