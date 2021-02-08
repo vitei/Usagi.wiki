@@ -17,6 +17,13 @@ Omni-depth is a special case for point light shadows where the shader is expecte
 
 Additionally you must have support for skeletal animation, usually through the use of a define set in the material definition. If the model is not static then the skeletal variation ".skel" will be used.  
 
+There are a few requirements for a model shader, it must have:  
+Input attributes uv0 - uVX (where X is the number of UVs)  
+Shader variable mTexMatrix (count equal to the number of texture reads which support transforms)  
+Shader variable iBoneCount (for skeletal animation)  
+
+The vertex shader must also include model_transform.inc so that the bone palette is available.  
+
 You can accomplish this using the defines system, or by creating a completely separate effect within the same effect pack.  
 
 Ayataka will attempt to parse to find good defaults as best it can, based on the texture names it will set the following shader boolean values if provided:  
