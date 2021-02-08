@@ -72,7 +72,7 @@ More detailed documentation
 ## 1.1 Quality of life improvements
 
 Exceptions and better error handling in conversion tools   
-Custom per game post process effects
+Custom per game post process effects  
 Improved consistency and functionality of Maths libraries    
 
 ## 1.2 Extended toolset
