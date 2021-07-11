@@ -38,6 +38,7 @@ AI Tool public release
 ## 0.5 Rendering Improvements
 
 Gamma correction  
+~~Custom per game post process effects~~    
 ~~Ambient occlusion~~  
 Physically based rendering  
 Improved bloom  
@@ -72,7 +73,6 @@ More detailed documentation
 ## 1.1 Quality of life improvements
 
 Exceptions and better error handling in conversion tools   
-Custom per game post process effects  
 Improved consistency and functionality of Maths libraries    
 
 ## 1.2 Extended toolset
