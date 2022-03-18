@@ -32,7 +32,7 @@ ResourceMgr no longer a singleton
 ## 0.4 Tools
 
 ~~Audio Tool updated to use XAudio2~~  
-Audio Tool public release  
+~~Audio Tool public release~~  
 AI Tool public release  
 
 ## 0.5 Rendering Improvements
