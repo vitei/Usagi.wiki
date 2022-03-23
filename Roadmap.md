@@ -33,7 +33,6 @@ ResourceMgr no longer a singleton
 
 ~~Audio Tool updated to use XAudio2~~  
 ~~Audio Tool public release~~  
-AI Tool public release  
 
 ## 0.5 Rendering Improvements
 
@@ -54,6 +53,7 @@ Update systems code to run on as many cores as available
 
 ## 0.7 Potential candidate for external projects
 
+AI Tool public release  
 AI tool extensible with per-project behaviours  
 Level Editor running the Usagi engine internally  
 Creation of entity hierarchies using the Level Editor  
