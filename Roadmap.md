@@ -44,22 +44,26 @@ Improved bloom
 Improved particles  
 Improved shadows  
 
-## 0.6 Multi-threading
+## 0.6 Resources
 
 Threaded resource loading  
 Threaded GPU command list generation  
+
+## 0.7 Multi-threading
+
 Entities referenced by ID  
 Update systems code to run on as many cores as available  
 
-## 0.7 Potential candidate for external projects
+## 0.8 Potential candidate for external projects
 
 AI Tool public release  
 AI tool extensible with per-project behaviours  
 Level Editor running the Usagi engine internally  
 Creation of entity hierarchies using the Level Editor  
-Replacement UI system  
+~~Replacement UI system~~  
 
-## 0.8 Optimization
+
+## 0.9 Optimization
 
 Faster graphics state creation (currently duplicate states avoided with with an optimized comparison)  
 Reduce draw calls (model instancing, shared particle buffers etc)
