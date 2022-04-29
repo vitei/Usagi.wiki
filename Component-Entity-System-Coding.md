@@ -492,6 +492,24 @@ static void OnCollision(const Inputs& inputs, Outputs& outputs, const ColliderIn
 }
 ```
 
+If rather than collisions you are looking for overlaps with shapes marked as trigger you can use the OnTrigger event instead
+
+```cpp
+struct TriggererInputs
+{
+	Required<usg::EntityID> entity;
+	Required<usg::CollisionMasks> collisionMasks;
+	Optional<usg::NetworkOwner, FromSelfOrParents> ownerUID;
+};
+
+DECLARE_SYSTEM(usg::SYSTEM_DEFAULT_PRIORITY) TRIGGERABLE
+
+static void OnTrigger(const Inputs& inputs, Outputs& outputs, const TriggererInputs& triggererInputs, usg::TriggerEventType eventType)
+{
+
+}
+```
+
 You can also mark systems as RAYCASTERS
 
 ```cpp
@@ -509,3 +527,4 @@ req.uRaycastId = N++;
 req.vTo = vLocalPos - 1000 * vUp;
 RaycastAsync(inputs, req);
 ```
+
