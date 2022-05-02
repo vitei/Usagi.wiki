@@ -492,7 +492,7 @@ static void OnCollision(const Inputs& inputs, Outputs& outputs, const ColliderIn
 }
 ```
 
-If rather than collisions you are looking for overlaps with shapes marked as trigger you can use the OnTrigger event instead
+If rather than collisions you are looking for overlaps anything entering your entities shape which is marked as a trigger you can use the OnTrigger event instead
 
 ```cpp
 struct TriggererInputs
