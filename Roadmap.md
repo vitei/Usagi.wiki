@@ -26,8 +26,7 @@ There is no aim to expand the scope of the engine from it's current lightweight 
 ~~Improved Vulkan stability~~  
 ~~Remove all validation warnings~~  
 ~~Support for data driven effect descriptors / vertex attributes~~  
-Resource pak files with dependencies listed <- Partially done for certain asset types, resources should have references to sub-references so they don't need the ResourceManager  
-ResourceMgr no longer a singleton  
+Resource pak files with dependencies listed
 
 ## 0.4 Tools
 
