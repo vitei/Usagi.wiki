@@ -513,6 +513,8 @@ static void OnTrigger(const Inputs& inputs, Outputs& outputs, const TriggererInp
 You can also mark systems as RAYCASTERS
 
 ```cpp
+DECLARE_SYSTEM(usg::SYSTEM_DEFAULT_PRIORITY) RAYCASTER
+
 static void OnRaycastHit(const Inputs& in, Outputs& out, const RaycastResult& result);
 ```
 
